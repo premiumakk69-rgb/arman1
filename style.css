@@ -1,0 +1,53 @@
+img {
+  width: 200px;
+  height: 260px;
+}
+.I1 {
+  filter: blur(8px);
+}
+.I2 {
+  filter: brightness(200%);
+}
+.I3 {
+  filter: contrast(250%);
+}
+.I4 {
+  filter: drop-shadow(4px 4px 3px red);
+}
+.I5 {
+  filter: grayscale(100%);
+}
+.I6 {
+  filter: hue-rotate(0.9turn);
+}
+.I7 {
+  filter: invert(100%);
+}
+.I8 {
+  filter: saturate(390%);
+}
+.I9 {
+  filter: sepia(60%);
+}
+.I10 {
+  filter: opacity(0.2);
+}
+
+.DNS {
+  filter: drop-shadow(4px 4px 3px red);
+  font-size: 100px;
+}
+.DNS:hover {
+  transition: all 2s linear;
+}
+@keyframes DNS {
+  from {
+    text-shadow: 0px 0px;
+  }
+  to {
+    text-shadow: 4px 4px;
+  }
+}
+
+
+#razm:checked~img{}
